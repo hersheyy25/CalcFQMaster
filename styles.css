@@ -231,6 +231,23 @@ h1.bubble {
 .unit-name { display: block; font-weight: 800; font-size: 14.5px; line-height: 1.2; }
 .unit-meta { display: block; font-size: 11.5px; color: var(--ink-faint); margin-top: 2px; }
 
+.unit.master {
+  background: linear-gradient(165deg, #fdf4ff, #f7ecff);
+  border-color: #ecd8f7;
+  margin-bottom: 4px;
+}
+.unit.master .unit-name {
+  font-family: "Bubblegum Sans", cursive;
+  font-weight: 400;
+  font-size: 16.5px;
+  letter-spacing: 0.3px;
+  color: #8a5aa8;
+}
+.unit.master[aria-current="true"] {
+  border-color: #dfc2f2;
+  box-shadow: 0 8px 16px -13px rgba(150, 110, 180, 0.95);
+}
+
 .units-foot {
   margin: 14px 8px 4px;
   font-family: "Caveat", cursive;
